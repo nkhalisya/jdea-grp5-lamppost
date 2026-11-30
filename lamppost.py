@@ -1,6 +1,6 @@
 # pip install geopandas pandas shapely requests 
 # run in terminal
-import re
+import json
 import geopandas as gpd
 import pandas as pd
 import requests
@@ -20,36 +20,16 @@ response = requests.get(lpurl)
 data = response.json()
 data_features = data['features']
 
-#test the api and print the first record
-print()
-print (len(data_features))
-print (data_features[0])
-print (data_features[0]['geometry'])
-print (data_features[0]['geometry']['coordinates'])
-
 # --- Convert Coordinates to Map Points ---
 points = []
 for feature in data_features:
     coords = feature["geometry"]["coordinates"]
-    # coords is longitude, coords is latitude
-    points.append(Point(coords[0], coords[1]))
+    points.append(Point(coords[0], coords[1])) # longitude, latitude
 
 lamppost_gdf = gpd.GeoDataFrame(geometry=points, crs="EPSG:4326")
 
 # --- Load Singapore Planning Areas Map ---
 planning_areas = gpd.read_file("planning_areas.geojson").to_crs("EPSG:4326")
-
-
-# Extract town/planning area name (e.g., Tampines, Bedok, Pasir Ris)
-def extract_area_name(desc):
-    match = re.search(r"<th>PLN_AREA_N</th>\s*<td>(.*?)</td>", str(desc))
-    return match.group(1).strip().title() if match else "Unknown"
-
-
-if "PLN_AREA_N" not in planning_areas.columns:
-    planning_areas["PLN_AREA_N"] = planning_areas["Description"].apply(
-        extract_area_name
-    )
 
 # --- Match Each Lamppost to Its Planning Area ---
 matched = gpd.sjoin(
@@ -68,5 +48,22 @@ grouped_lampposts = (
     .reset_index(drop=True) #so that the index is reset to 0,1,2,... instead of the original index values
 )
 
-print(grouped_lampposts)
+# checks
+print()
+print(f"Total lamp posts from raw data: {len(data_features)}")                          # 126144
+print(f"Total lamp posts after matching: {grouped_lampposts['lamppost_count'].sum()}")  # 126140
 
+# 4 lamp post short
+pln_area_n_null = matched[matched['PLN_AREA_N'].isna()] # "PLN_AREA_N": null
+print(pln_area_n_null)
+
+# * generate files for visibility
+# ** API call lamp posts
+# with open("lamp_posts_api.json", "w", encoding="utf-8") as f:
+#     json.dump(data_features, f, indent=4)
+
+# ** spatial join (sjoin) lamp posts
+# matched.to_file("lamp_posts_sjoin.json", driver="GeoJSON")
+
+# ** grouped by "PLN_AREA_N" lamp posts
+# grouped_lampposts.to_json("lamp_posts_grouped.json", orient="records", indent=4)
