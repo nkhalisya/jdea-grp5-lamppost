@@ -116,6 +116,41 @@ npc_only = structured_crime[
     structured_crime["Raw_Location"].str.contains("NPC", case=False, na=False)
 ].copy()
 
+# Roll URA sub-zones / industrial estates into their covering SPF NPC towns
+ura_to_npc_town = {
+    # Jurong West / Nanyang NPC jurisdiction
+    "PIONEER": "JURONG WEST",
+    "BOON LAY": "JURONG WEST",
+    "TUAS": "JURONG WEST",
+    # Woodlands West NPC jurisdiction
+    "SUNGEI KADUT": "WOODLANDS",
+    "LIM CHU KANG": "WOODLANDS",
+    # Yishun North NPC jurisdiction
+    "MANDAI": "YISHUN",
+    # Choa Chu Kang NPC jurisdiction
+    "TENGAH": "CHOA CHU KANG",
+    # Ang Mo Kio / Sengkang jurisdiction
+    "SELETAR": "SENGKANG",
+    # Hougang / Paya Lebar jurisdiction
+    "PAYA LEBAR": "HOUGANG",
+    # Changi NPC jurisdiction
+    "CHANGI BAY": "CHANGI",
+    # Central Division (Bukit Merah East / Marina Bay / Rochor)
+    "OUTRAM": "BUKIT MERAH",
+    "MUSEUM": "ROCHOR",
+    "SINGAPORE RIVER": "DOWNTOWN CORE",
+    "MARINA SOUTH": "DOWNTOWN CORE",
+    "MARINA EAST": "DOWNTOWN CORE",
+    "STRAITS VIEW": "DOWNTOWN CORE",
+    # Tanglin / Newton / Novena / River Valley (Tanglin Division)
+    "NOVENA": "TOA PAYOH",
+    "NEWTON": "ORCHARD",
+    "RIVER VALLEY": "ORCHARD",
+    "TANGLIN": "BUKIT TIMAH",
+}
+
+planning_areas["PLN_AREA_N"] = planning_areas["PLN_AREA_N"].replace(ura_to_npc_town)
+
 # 4. Map NPC names to URA Planning Area names
 npc_mapping = {
     "ANG MO KIO NORTH": "ANG MO KIO",
@@ -133,6 +168,7 @@ npc_mapping = {
     "MARINA BAY": "DOWNTOWN CORE",
     "WOODLEIGH": "TOA PAYOH",  # <-- Added Woodleigh NPC -> Toa Payoh
 }
+
 
 def map_to_planning_area(raw_loc):
     # Takes "Central Police Division - Bukit Merah East NPC" -> "BUKIT MERAH EAST"
