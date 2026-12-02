@@ -31,6 +31,31 @@ lamppost_gdf = gpd.GeoDataFrame(geometry=points, crs="EPSG:4326")
 # --- Load Singapore Planning Areas Map ---
 planning_areas = gpd.read_file("planning_areas.geojson").to_crs("EPSG:4326")
 
+ura_to_npc_town = {
+    "PIONEER": "JURONG WEST",
+    "BOON LAY": "JURONG WEST",
+    "TUAS": "JURONG WEST",
+    "SUNGEI KADUT": "WOODLANDS",
+    "LIM CHU KANG": "WOODLANDS",
+    "MANDAI": "YISHUN",
+    "TENGAH": "CHOA CHU KANG",
+    "SELETAR": "SENGKANG",
+    "PAYA LEBAR": "HOUGANG",
+    "CHANGI BAY": "CHANGI",
+    "OUTRAM": "BUKIT MERAH",
+    "MUSEUM": "ROCHOR",
+    "SINGAPORE RIVER": "DOWNTOWN CORE",
+    "MARINA SOUTH": "DOWNTOWN CORE",
+    "MARINA EAST": "DOWNTOWN CORE",
+    "STRAITS VIEW": "DOWNTOWN CORE",
+    "NOVENA": "TOA PAYOH",
+    "NEWTON": "ORCHARD",
+    "RIVER VALLEY": "ORCHARD",
+    "TANGLIN": "BUKIT TIMAH",
+}
+planning_areas["PLN_AREA_N"] = planning_areas["PLN_AREA_N"].replace(
+    ura_to_npc_town
+)
 # --- Match Each Lamppost to Its Planning Area ---
 matched = gpd.sjoin(
     lamppost_gdf,
@@ -115,39 +140,6 @@ print(structured_crime.head(10))
 npc_only = structured_crime[
     structured_crime["Raw_Location"].str.contains("NPC", case=False, na=False)
 ].copy()
-
-# Roll URA sub-zones / industrial estates into their covering SPF NPC towns
-ura_to_npc_town = {
-    # Jurong West / Nanyang NPC jurisdiction
-    "PIONEER": "JURONG WEST",
-    "BOON LAY": "JURONG WEST",
-    "TUAS": "JURONG WEST",
-    # Woodlands West NPC jurisdiction
-    "SUNGEI KADUT": "WOODLANDS",
-    "LIM CHU KANG": "WOODLANDS",
-    # Yishun North NPC jurisdiction
-    "MANDAI": "YISHUN",
-    # Choa Chu Kang NPC jurisdiction
-    "TENGAH": "CHOA CHU KANG",
-    # Ang Mo Kio / Sengkang jurisdiction
-    "SELETAR": "SENGKANG",
-    # Hougang / Paya Lebar jurisdiction
-    "PAYA LEBAR": "HOUGANG",
-    # Changi NPC jurisdiction
-    "CHANGI BAY": "CHANGI",
-    # Central Division (Bukit Merah East / Marina Bay / Rochor)
-    "OUTRAM": "BUKIT MERAH",
-    "MUSEUM": "ROCHOR",
-    "SINGAPORE RIVER": "DOWNTOWN CORE",
-    "MARINA SOUTH": "DOWNTOWN CORE",
-    "MARINA EAST": "DOWNTOWN CORE",
-    "STRAITS VIEW": "DOWNTOWN CORE",
-    # Tanglin / Newton / Novena / River Valley (Tanglin Division)
-    "NOVENA": "TOA PAYOH",
-    "NEWTON": "ORCHARD",
-    "RIVER VALLEY": "ORCHARD",
-    "TANGLIN": "BUKIT TIMAH",
-}
 
 planning_areas["PLN_AREA_N"] = planning_areas["PLN_AREA_N"].replace(ura_to_npc_town)
 
