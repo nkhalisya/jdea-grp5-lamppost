@@ -102,7 +102,19 @@ grouped_crime["avg_crime_3yr"] = (
 )
 
 #  checks
+# 238
+print(f"\nTotal number of crimes in 2023 raw_location: {outdoor_crimes["2023"].sum()}")
+print(f"Total number of crimes in 2023 grouped: {grouped_crime["2023"].sum()}")
 
+# 230
+print(f"\nTotal number of crimes in 2024 raw_location: {outdoor_crimes["2024"].sum()}")
+print(f"Total number of crimes in 2024 grouped: {grouped_crime["2024"].sum()}")
+
+#  220
+print(f"\nTotal number of crimes in 2025 raw_location: {outdoor_crimes["2025"].sum()}")
+print(f"Total number of crimes in 2025 grouped: {grouped_crime["2025"].sum()}")
+
+# * generate files for visibility
 # ** crime rate csv raw data
 crime_raw.to_json("output/testing/cr_raw.json", orient="records", indent=4)
 
