@@ -1,6 +1,0 @@
-Crime_Type,2025,2024,2023,avg_crime_3yr,Status
-Housebreaking,108.0,118.0,134.0,120.0,Included (Outdoor/Property)
-Outrage Of Modesty,1498.0,1400.0,1487.0,1461.7,Excluded (Indoor/Transit)
-Robbery,26.0,20.0,17.0,21.0,Included (Outdoor/Property)
-Snatch Theft,11.0,11.0,20.0,14.0,Included (Outdoor/Property)
-Theft Of Motor Vehicle,75.0,81.0,67.0,74.3,Included (Outdoor/Property)
