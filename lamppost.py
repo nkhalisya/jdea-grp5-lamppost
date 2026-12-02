@@ -29,7 +29,7 @@ for feature in data_features:
 lamppost_gdf = gpd.GeoDataFrame(geometry=points, crs="EPSG:4326")
 
 # --- Load Singapore Planning Areas Map ---
-planning_areas = gpd.read_file("planning_areas.geojson").to_crs("EPSG:4326")
+planning_areas = gpd.read_file("datasets/planning_areas.geojson").to_crs("EPSG:4326")
 
 ura_to_npc_town = {
     "PIONEER": "JURONG WEST",
@@ -95,10 +95,10 @@ print(pln_area_n_null)
 import pandas as pd
 
 # Replace 'crimerates.csv' with the exact name of your CSV file in VS Code
-crime_rate = pd.read_csv("crimerates.csv", header=None, nrows=20)
+crime_rate = pd.read_csv("datasets/crimerates.csv", header=None, nrows=20)
 print(crime_rate)
 
-crime_raw = pd.read_csv("crimerates.csv", skiprows=10)
+crime_raw = pd.read_csv("datasets/crimerates.csv", skiprows=10)
 
 # Rename first column to 'Data Series' and clean column names (e.g., '2025.0' -> '2025')
 crime_raw.columns = [str(col).replace(".0", "").strip() for col in crime_raw.columns]

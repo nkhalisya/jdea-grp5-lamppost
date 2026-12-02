@@ -1,0 +1,169 @@
+Raw_Location,Crime_Type,2025,2024,2023,PLN_AREA_N
+Central Police Division - Bukit Merah East NPC,Robbery,1,0,0,BUKIT MERAH
+Central Police Division - Bukit Merah East NPC,Housebreaking,5,1,4,BUKIT MERAH
+Central Police Division - Bukit Merah East NPC,Snatch Theft,0,1,0,BUKIT MERAH
+Central Police Division - Bukit Merah East NPC,Theft Of Motor Vehicle,0,2,1,BUKIT MERAH
+Central Police Division - Marina Bay NPC,Robbery,2,0,1,DOWNTOWN CORE
+Central Police Division - Marina Bay NPC,Housebreaking,8,11,5,DOWNTOWN CORE
+Central Police Division - Marina Bay NPC,Snatch Theft,0,0,0,DOWNTOWN CORE
+Central Police Division - Marina Bay NPC,Theft Of Motor Vehicle,1,0,1,DOWNTOWN CORE
+Central Police Division - Rochor NPC,Robbery,4,0,2,ROCHOR
+Central Police Division - Rochor NPC,Housebreaking,4,5,4,ROCHOR
+Central Police Division - Rochor NPC,Snatch Theft,0,2,1,ROCHOR
+Central Police Division - Rochor NPC,Theft Of Motor Vehicle,3,3,3,ROCHOR
+Clementi Police Division - Bukit Merah West NPC,Robbery,1,0,0,BUKIT MERAH
+Clementi Police Division - Bukit Merah West NPC,Housebreaking,4,3,5,BUKIT MERAH
+Clementi Police Division - Bukit Merah West NPC,Snatch Theft,1,1,0,BUKIT MERAH
+Clementi Police Division - Bukit Merah West NPC,Theft Of Motor Vehicle,1,5,2,BUKIT MERAH
+Clementi Police Division - Clementi NPC,Robbery,1,0,0,CLEMENTI
+Clementi Police Division - Clementi NPC,Housebreaking,2,4,1,CLEMENTI
+Clementi Police Division - Clementi NPC,Snatch Theft,0,0,0,CLEMENTI
+Clementi Police Division - Clementi NPC,Theft Of Motor Vehicle,3,2,1,CLEMENTI
+Clementi Police Division - Jurong East NPC,Robbery,0,0,0,JURONG EAST
+Clementi Police Division - Jurong East NPC,Housebreaking,1,2,4,JURONG EAST
+Clementi Police Division - Jurong East NPC,Snatch Theft,0,0,0,JURONG EAST
+Clementi Police Division - Jurong East NPC,Theft Of Motor Vehicle,1,3,1,JURONG EAST
+Clementi Police Division - Queenstown NPC,Robbery,0,1,0,QUEENSTOWN
+Clementi Police Division - Queenstown NPC,Housebreaking,8,8,2,QUEENSTOWN
+Clementi Police Division - Queenstown NPC,Snatch Theft,0,0,0,QUEENSTOWN
+Clementi Police Division - Queenstown NPC,Theft Of Motor Vehicle,1,3,2,QUEENSTOWN
+Tanglin Police Division - Bishan NPC,Robbery,2,0,0,BISHAN
+Tanglin Police Division - Bishan NPC,Housebreaking,0,3,2,BISHAN
+Tanglin Police Division - Bishan NPC,Snatch Theft,0,0,0,BISHAN
+Tanglin Police Division - Bishan NPC,Theft Of Motor Vehicle,0,1,0,BISHAN
+Tanglin Police Division - Bukit Timah NPC,Robbery,0,0,0,BUKIT TIMAH
+Tanglin Police Division - Bukit Timah NPC,Housebreaking,4,2,2,BUKIT TIMAH
+Tanglin Police Division - Bukit Timah NPC,Snatch Theft,0,0,0,BUKIT TIMAH
+Tanglin Police Division - Bukit Timah NPC,Theft Of Motor Vehicle,0,1,0,BUKIT TIMAH
+Tanglin Police Division - Kampong Java NPC,Robbery,0,1,0,KALLANG
+Tanglin Police Division - Kampong Java NPC,Housebreaking,5,2,3,KALLANG
+Tanglin Police Division - Kampong Java NPC,Snatch Theft,0,0,0,KALLANG
+Tanglin Police Division - Kampong Java NPC,Theft Of Motor Vehicle,1,3,0,KALLANG
+Tanglin Police Division - Orchard NPC,Robbery,1,1,0,ORCHARD
+Tanglin Police Division - Orchard NPC,Housebreaking,2,6,5,ORCHARD
+Tanglin Police Division - Orchard NPC,Snatch Theft,1,1,0,ORCHARD
+Tanglin Police Division - Orchard NPC,Theft Of Motor Vehicle,0,1,0,ORCHARD
+Tanglin Police Division - Toa Payoh NPC,Robbery,0,1,1,TOA PAYOH
+Tanglin Police Division - Toa Payoh NPC,Housebreaking,1,0,7,TOA PAYOH
+Tanglin Police Division - Toa Payoh NPC,Snatch Theft,2,0,0,TOA PAYOH
+Tanglin Police Division - Toa Payoh NPC,Theft Of Motor Vehicle,5,1,1,TOA PAYOH
+Ang Mo Kio Police Division - Ang Mo Kio North NPC,Robbery,0,1,0,ANG MO KIO
+Ang Mo Kio Police Division - Ang Mo Kio North NPC,Housebreaking,0,1,3,ANG MO KIO
+Ang Mo Kio Police Division - Ang Mo Kio North NPC,Snatch Theft,1,0,2,ANG MO KIO
+Ang Mo Kio Police Division - Ang Mo Kio North NPC,Theft Of Motor Vehicle,3,1,0,ANG MO KIO
+Ang Mo Kio Police Division - Ang Mo Kio South NPC,Robbery,0,0,0,ANG MO KIO
+Ang Mo Kio Police Division - Ang Mo Kio South NPC,Housebreaking,2,2,0,ANG MO KIO
+Ang Mo Kio Police Division - Ang Mo Kio South NPC,Snatch Theft,1,0,2,ANG MO KIO
+Ang Mo Kio Police Division - Ang Mo Kio South NPC,Theft Of Motor Vehicle,0,0,1,ANG MO KIO
+Ang Mo Kio Police Division - Hougang NPC,Robbery,1,1,1,HOUGANG
+Ang Mo Kio Police Division - Hougang NPC,Housebreaking,2,1,5,HOUGANG
+Ang Mo Kio Police Division - Hougang NPC,Snatch Theft,0,0,2,HOUGANG
+Ang Mo Kio Police Division - Hougang NPC,Theft Of Motor Vehicle,2,1,2,HOUGANG
+Ang Mo Kio Police Division - Punggol NPC,Robbery,2,1,2,PUNGGOL
+Ang Mo Kio Police Division - Punggol NPC,Housebreaking,3,4,1,PUNGGOL
+Ang Mo Kio Police Division - Punggol NPC,Snatch Theft,0,0,0,PUNGGOL
+Ang Mo Kio Police Division - Punggol NPC,Theft Of Motor Vehicle,4,6,1,PUNGGOL
+Ang Mo Kio Police Division - Sembawang NPC,Robbery,0,0,0,SEMBAWANG
+Ang Mo Kio Police Division - Sembawang NPC,Housebreaking,0,0,0,SEMBAWANG
+Ang Mo Kio Police Division - Sembawang NPC,Snatch Theft,0,0,0,SEMBAWANG
+Ang Mo Kio Police Division - Sembawang NPC,Theft Of Motor Vehicle,0,0,0,SEMBAWANG
+Ang Mo Kio Police Division - Sengkang NPC,Robbery,2,0,1,SENGKANG
+Ang Mo Kio Police Division - Sengkang NPC,Housebreaking,2,3,3,SENGKANG
+Ang Mo Kio Police Division - Sengkang NPC,Snatch Theft,0,0,1,SENGKANG
+Ang Mo Kio Police Division - Sengkang NPC,Theft Of Motor Vehicle,3,6,5,SENGKANG
+Ang Mo Kio Police Division - Serangoon NPC,Robbery,0,0,0,SERANGOON
+Ang Mo Kio Police Division - Serangoon NPC,Housebreaking,4,4,2,SERANGOON
+Ang Mo Kio Police Division - Serangoon NPC,Snatch Theft,0,0,2,SERANGOON
+Ang Mo Kio Police Division - Serangoon NPC,Theft Of Motor Vehicle,1,0,2,SERANGOON
+Ang Mo Kio Police Division - Yishun North NPC,Robbery,0,0,0,YISHUN
+Ang Mo Kio Police Division - Yishun North NPC,Housebreaking,0,0,0,YISHUN
+Ang Mo Kio Police Division - Yishun North NPC,Snatch Theft,0,0,0,YISHUN
+Ang Mo Kio Police Division - Yishun North NPC,Theft Of Motor Vehicle,0,0,0,YISHUN
+Ang Mo Kio Police Division - Yishun South NPC,Robbery,0,0,0,YISHUN
+Ang Mo Kio Police Division - Yishun South NPC,Housebreaking,0,0,0,YISHUN
+Ang Mo Kio Police Division - Yishun South NPC,Snatch Theft,0,0,0,YISHUN
+Ang Mo Kio Police Division - Yishun South NPC,Theft Of Motor Vehicle,0,0,0,YISHUN
+Ang Mo Kio Police Division - Woodleigh NPC,Robbery,0,1,0,TOA PAYOH
+Ang Mo Kio Police Division - Woodleigh NPC,Housebreaking,4,2,2,TOA PAYOH
+Ang Mo Kio Police Division - Woodleigh NPC,Snatch Theft,1,0,0,TOA PAYOH
+Ang Mo Kio Police Division - Woodleigh NPC,Theft Of Motor Vehicle,2,4,0,TOA PAYOH
+Bedok Police Division - Bedok NPC,Robbery,0,1,1,BEDOK
+Bedok Police Division - Bedok NPC,Housebreaking,2,8,10,BEDOK
+Bedok Police Division - Bedok NPC,Snatch Theft,1,1,1,BEDOK
+Bedok Police Division - Bedok NPC,Theft Of Motor Vehicle,2,3,2,BEDOK
+Bedok Police Division - Changi NPC,Robbery,1,0,0,CHANGI
+Bedok Police Division - Changi NPC,Housebreaking,1,3,1,CHANGI
+Bedok Police Division - Changi NPC,Snatch Theft,0,0,1,CHANGI
+Bedok Police Division - Changi NPC,Theft Of Motor Vehicle,2,0,1,CHANGI
+Bedok Police Division - Geylang NPC,Robbery,2,2,1,GEYLANG
+Bedok Police Division - Geylang NPC,Housebreaking,8,6,15,GEYLANG
+Bedok Police Division - Geylang NPC,Snatch Theft,0,1,0,GEYLANG
+Bedok Police Division - Geylang NPC,Theft Of Motor Vehicle,3,3,5,GEYLANG
+Bedok Police Division - Marine Parade NPC,Robbery,0,1,0,MARINE PARADE
+Bedok Police Division - Marine Parade NPC,Housebreaking,1,1,5,MARINE PARADE
+Bedok Police Division - Marine Parade NPC,Snatch Theft,0,1,0,MARINE PARADE
+Bedok Police Division - Marine Parade NPC,Theft Of Motor Vehicle,0,0,0,MARINE PARADE
+Bedok Police Division - Pasir Ris NPC,Robbery,0,2,1,PASIR RIS
+Bedok Police Division - Pasir Ris NPC,Housebreaking,2,3,4,PASIR RIS
+Bedok Police Division - Pasir Ris NPC,Snatch Theft,0,0,0,PASIR RIS
+Bedok Police Division - Pasir Ris NPC,Theft Of Motor Vehicle,2,1,3,PASIR RIS
+Bedok Police Division - Tampines NPC,Robbery,0,2,1,TAMPINES
+Bedok Police Division - Tampines NPC,Housebreaking,4,3,5,TAMPINES
+Bedok Police Division - Tampines NPC,Snatch Theft,1,0,1,TAMPINES
+Bedok Police Division - Tampines NPC,Theft Of Motor Vehicle,3,2,5,TAMPINES
+Jurong Police Division - Bukit Batok NPC,Robbery,0,0,2,BUKIT BATOK
+Jurong Police Division - Bukit Batok NPC,Housebreaking,0,6,3,BUKIT BATOK
+Jurong Police Division - Bukit Batok NPC,Snatch Theft,0,1,1,BUKIT BATOK
+Jurong Police Division - Bukit Batok NPC,Theft Of Motor Vehicle,5,2,3,BUKIT BATOK
+Jurong Police Division - Bukit Panjang NPC,Robbery,1,0,1,BUKIT PANJANG
+Jurong Police Division - Bukit Panjang NPC,Housebreaking,2,1,1,BUKIT PANJANG
+Jurong Police Division - Bukit Panjang NPC,Snatch Theft,0,0,0,BUKIT PANJANG
+Jurong Police Division - Bukit Panjang NPC,Theft Of Motor Vehicle,1,2,1,BUKIT PANJANG
+Jurong Police Division - Choa Chu Kang NPC,Robbery,2,1,0,CHOA CHU KANG
+Jurong Police Division - Choa Chu Kang NPC,Housebreaking,4,0,0,CHOA CHU KANG
+Jurong Police Division - Choa Chu Kang NPC,Snatch Theft,0,1,1,CHOA CHU KANG
+Jurong Police Division - Choa Chu Kang NPC,Theft Of Motor Vehicle,2,9,2,CHOA CHU KANG
+Jurong Police Division - Jurong West NPC,Robbery,0,0,0,JURONG WEST
+Jurong Police Division - Jurong West NPC,Housebreaking,8,8,10,JURONG WEST
+Jurong Police Division - Jurong West NPC,Snatch Theft,1,0,1,JURONG WEST
+Jurong Police Division - Jurong West NPC,Theft Of Motor Vehicle,0,3,3,JURONG WEST
+Jurong Police Division - Nanyang NPC,Robbery,1,2,0,JURONG WEST
+Jurong Police Division - Nanyang NPC,Housebreaking,8,3,8,JURONG WEST
+Jurong Police Division - Nanyang NPC,Snatch Theft,0,1,1,JURONG WEST
+Jurong Police Division - Nanyang NPC,Theft Of Motor Vehicle,5,5,5,JURONG WEST
+Jurong Police Division - Woodlands NPC,Robbery,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands NPC,Housebreaking,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands NPC,Snatch Theft,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands NPC,Theft Of Motor Vehicle,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands East NPC,Robbery,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands East NPC,Housebreaking,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands East NPC,Snatch Theft,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands East NPC,Theft Of Motor Vehicle,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands West NPC,Robbery,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands West NPC,Housebreaking,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands West NPC,Snatch Theft,0,0,0,WOODLANDS
+Jurong Police Division - Woodlands West NPC,Theft Of Motor Vehicle,0,0,0,WOODLANDS
+Woodlands Police Division - Woodlands East NPC,Robbery,0,0,1,WOODLANDS
+Woodlands Police Division - Woodlands East NPC,Housebreaking,0,3,2,WOODLANDS
+Woodlands Police Division - Woodlands East NPC,Snatch Theft,0,0,1,WOODLANDS
+Woodlands Police Division - Woodlands East NPC,Theft Of Motor Vehicle,3,0,4,WOODLANDS
+Woodlands Police Division - Woodlands West NPC,Robbery,0,0,0,WOODLANDS
+Woodlands Police Division - Woodlands West NPC,Housebreaking,2,2,1,WOODLANDS
+Woodlands Police Division - Woodlands West NPC,Snatch Theft,0,0,0,WOODLANDS
+Woodlands Police Division - Woodlands West NPC,Theft Of Motor Vehicle,9,4,4,WOODLANDS
+Woodlands Police Division - Yishun North NPC,Robbery,0,1,1,YISHUN
+Woodlands Police Division - Yishun North NPC,Housebreaking,0,3,3,YISHUN
+Woodlands Police Division - Yishun North NPC,Snatch Theft,0,0,1,YISHUN
+Woodlands Police Division - Yishun North NPC,Theft Of Motor Vehicle,0,1,4,YISHUN
+Woodlands Police Division - Yishun South NPC,Robbery,0,0,0,YISHUN
+Woodlands Police Division - Yishun South NPC,Housebreaking,0,2,0,YISHUN
+Woodlands Police Division - Yishun South NPC,Snatch Theft,0,0,0,YISHUN
+Woodlands Police Division - Yishun South NPC,Theft Of Motor Vehicle,0,1,1,YISHUN
+Woodlands Police Division - Yishun NPC,Robbery,1,0,0,YISHUN
+Woodlands Police Division - Yishun NPC,Housebreaking,2,0,0,YISHUN
+Woodlands Police Division - Yishun NPC,Snatch Theft,1,0,0,YISHUN
+Woodlands Police Division - Yishun NPC,Theft Of Motor Vehicle,5,0,0,YISHUN
+Woodlands Police Division - Sembawang NPC,Robbery,1,0,0,SEMBAWANG
+Woodlands Police Division - Sembawang NPC,Housebreaking,3,2,6,SEMBAWANG
+Woodlands Police Division - Sembawang NPC,Snatch Theft,0,0,1,SEMBAWANG
+Woodlands Police Division - Sembawang NPC,Theft Of Motor Vehicle,2,2,1,SEMBAWANG

@@ -1,0 +1,134 @@
+[
+    {
+        "PLN_AREA_N":"JURONG WEST",
+        "lamppost_count":11885
+    },
+    {
+        "PLN_AREA_N":"BUKIT TIMAH",
+        "lamppost_count":9096
+    },
+    {
+        "PLN_AREA_N":"BEDOK",
+        "lamppost_count":7877
+    },
+    {
+        "PLN_AREA_N":"WOODLANDS",
+        "lamppost_count":6844
+    },
+    {
+        "PLN_AREA_N":"HOUGANG",
+        "lamppost_count":6378
+    },
+    {
+        "PLN_AREA_N":"TOA PAYOH",
+        "lamppost_count":6317
+    },
+    {
+        "PLN_AREA_N":"SERANGOON",
+        "lamppost_count":5115
+    },
+    {
+        "PLN_AREA_N":"TAMPINES",
+        "lamppost_count":4911
+    },
+    {
+        "PLN_AREA_N":"SENGKANG",
+        "lamppost_count":4581
+    },
+    {
+        "PLN_AREA_N":"BUKIT MERAH",
+        "lamppost_count":4485
+    },
+    {
+        "PLN_AREA_N":"QUEENSTOWN",
+        "lamppost_count":4414
+    },
+    {
+        "PLN_AREA_N":"YISHUN",
+        "lamppost_count":4156
+    },
+    {
+        "PLN_AREA_N":"GEYLANG",
+        "lamppost_count":4127
+    },
+    {
+        "PLN_AREA_N":"ANG MO KIO",
+        "lamppost_count":3931
+    },
+    {
+        "PLN_AREA_N":"DOWNTOWN CORE",
+        "lamppost_count":3414
+    },
+    {
+        "PLN_AREA_N":"KALLANG",
+        "lamppost_count":3317
+    },
+    {
+        "PLN_AREA_N":"PASIR RIS",
+        "lamppost_count":3227
+    },
+    {
+        "PLN_AREA_N":"CHANGI",
+        "lamppost_count":3092
+    },
+    {
+        "PLN_AREA_N":"SEMBAWANG",
+        "lamppost_count":2932
+    },
+    {
+        "PLN_AREA_N":"JURONG EAST",
+        "lamppost_count":2882
+    },
+    {
+        "PLN_AREA_N":"BISHAN",
+        "lamppost_count":2557
+    },
+    {
+        "PLN_AREA_N":"CLEMENTI",
+        "lamppost_count":2555
+    },
+    {
+        "PLN_AREA_N":"BUKIT BATOK",
+        "lamppost_count":2555
+    },
+    {
+        "PLN_AREA_N":"CHOA CHU KANG",
+        "lamppost_count":2395
+    },
+    {
+        "PLN_AREA_N":"MARINE PARADE",
+        "lamppost_count":2358
+    },
+    {
+        "PLN_AREA_N":"BUKIT PANJANG",
+        "lamppost_count":2073
+    },
+    {
+        "PLN_AREA_N":"PUNGGOL",
+        "lamppost_count":1943
+    },
+    {
+        "PLN_AREA_N":"WESTERN WATER CATCHMENT",
+        "lamppost_count":1942
+    },
+    {
+        "PLN_AREA_N":"ROCHOR",
+        "lamppost_count":1717
+    },
+    {
+        "PLN_AREA_N":"ORCHARD",
+        "lamppost_count":1712
+    },
+    {
+        "PLN_AREA_N":"CENTRAL WATER CATCHMENT",
+        "lamppost_count":966
+    },
+    {
+        "PLN_AREA_N":"WESTERN ISLANDS",
+        "lamppost_count":315
+    },
+    {
+        "PLN_AREA_N":"SIMPANG",
+        "lamppost_count":71
+    }
+]
