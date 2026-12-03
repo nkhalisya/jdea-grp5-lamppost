@@ -2,7 +2,6 @@
 # run in terminal
 import json
 import geopandas as gpd
-import pandas as pd
 import requests
 from shapely.geometry import Point
           

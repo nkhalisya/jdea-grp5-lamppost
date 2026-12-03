@@ -114,6 +114,8 @@ print(f"Total number of crimes in 2024 grouped: {grouped_crime["2024"].sum()}")
 print(f"\nTotal number of crimes in 2025 raw_location: {outdoor_crimes["2025"].sum()}")
 print(f"Total number of crimes in 2025 grouped: {grouped_crime["2025"].sum()}")
 
+print(f"\nSum of 3-year crime average: {grouped_crime['avg_crime_3yr'].sum()}") # 229.39999999999998
+
 # * generate files for visibility
 # ** crime rate csv raw data
 crime_raw.to_json("output/testing/cr_raw.json", orient="records", indent=4)

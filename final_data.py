@@ -81,5 +81,16 @@ print(crime_breakdown.sort_values(by="avg_crime_3yr", ascending=False))
 crime_breakdown.to_csv("output/crime_breakdown_by_type.csv", index=False)
 
 # check
+# lamp posts
+print(f"\nTotal number of lamposts in final dataset: {final_df['lamppost_count'].sum()}") # 122846
+print(f"{(lp.grouped_lampposts['lamppost_count'].sum() - final_df['lamppost_count'].sum())} lamp posts missing from final dataset")
+
+missing_lampposts = lp.grouped_lampposts[~lp.grouped_lampposts["PLN_AREA_N"].isin(final_df["PLN_AREA_N"])]
+print(f"\n--- {missing_lampposts['lamppost_count'].sum()} Missing Lampposts by Planning Area --- ")
+print(missing_lampposts)
+
+# crime
+print(f"\nSum of 3-year crime average in final dataset: {final_df['avg_crime_3yr'].sum()}") # 229.4
+
 # ** Merged Lamppost & 3-Year Crime Dataset (2023–2025)
 merged_df.to_csv("output/testing/merged_lamp_posts_3yr_crime.csv", index=0)
