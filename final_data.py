@@ -52,7 +52,7 @@ final_df = (
 print(final_df)
 
 print(f"\nCorrelation (Lampposts/km² vs. Crimes/km²): {corr_density:.3f}")
-print(f"Correlation (Lampposts/km² vs. Avg 3-Yr Crime Count): {corr_raw_crime:.3f}")
+print(f"Correlation (Lampposts Count vs. Avg 3-Yr Crime Count): {corr_raw_crime:.3f}")
 
 # 10. Save final cleaned dataset to CSV
 final_df["Map_Location"] = final_df["PLN_AREA_N"] + ", Singapore"
